@@ -1,0 +1,27 @@
+{
+    "name": "tk mcp dev app",
+    "dockerComposeFile": [
+        "../docker-compose.yaml"
+    ],
+    "service": "tk_mcp_app",
+    "workspaceFolder": "/workspace",
+    "shutdownAction": "stopCompose",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-python.vscode-pylance",
+                "ms-python.python",
+                "ms-toolsai.jupyter",
+                "ms-python.mypy-type-checker",
+                "LittleFoxTeam.vscode-python-test-adapter",
+                "charliermarsh.ruff",
+                "streetsidesoftware.code-spell-checker",
+                "hediet.vscode-drawio"
+            ]
+        }
+    },
+    "features": {
+        "ghcr.io/devcontainers/features/docker-outside-of-docker": {},
+        "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {}
+    }
+}

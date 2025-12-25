@@ -1,0 +1,9 @@
+services:
+  tk_mcp_app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: develop
+    container_name: tk_mcp_app 
+    volumes:
+      - ./:/workspace

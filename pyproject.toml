@@ -1,0 +1,16 @@
+[project]
+name = "tk_mcp"
+version = "0.1.0"
+description = "mcp server for tachikoma"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "docker>=7.1.0",
+    "mcp[cli]>=1.9.2",
+    "pydantic>=2.11.5",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.0",
+]
